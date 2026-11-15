@@ -144,3 +144,7 @@
 2. [Video Notes](/Part%2019/recursion.py)
 3. [Count from 1 to n using Recursion](/Part%2019/count%20upto%20n.py)
 4. [Sum of n Natural Numbers using Recursion](/Part%2019/sum%20of%20n%20natural%20numbers.py)
+
+## **Day 20:** [Text File Handling](/Part%2020/)
+1. [Notes](/Part%2020/file%20handling.md)
+2. [Video Notes](/Part%2020/file%20handling.py)
