@@ -134,3 +134,7 @@
 3. [Find the student with maximum and minimum marks](/Part%2017/max%20and%20min%20marks.py)
 
 ### [Practice Probelms](/Part%2017/practice%20question.md)
+
+## **Day 18:** [Functions in Python](/Part%2018/)
+1. [Notes](/Part%2018/function.md)
+2. [Video Notes](/Part%2018/function.py)
